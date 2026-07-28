@@ -4,21 +4,6 @@
 
 ![React](https://img.shields.io/badge/React-18.3-blue) ![Vite](https://img.shields.io/badge/Vite-5.x-purple) ![AI](https://img.shields.io/badge/AI-NLP_Javascript-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-### 🔗 GitHub Repository
-**To submit:** Push this project to your GitHub and paste the link.
-
-```bash
-# Steps to push
-cd smart-appointment-system
-git init
-git add .
-git commit -m "Initial commit - AI Smart Appointment System"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ai-smart-booking.git
-git push -u origin main
-```
-
----
 
 ## 🚀 Live Demo Features
 
