@@ -140,12 +140,5 @@ npm run preview
 
 ---
 
-## 📸 Screenshots (Add after running)
-
-- Day View showing booked vs available
-- AI chat handling "Book tomorrow 3pm" → conflict → alternatives → confirm
-- Week & Month views
-
----
 
 **Developed for Project Task 1 – AI-Powered Smart Appointment Booking System**
